@@ -1,0 +1,1600 @@
+@import "tailwindcss";
+:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#e7edf7;background:#0b1220;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer}
+.app-shell{min-height:100vh;display:flex;background:#0b1220}.sidebar{width:258px;flex-shrink:0;background:#101a2b;border-right:1px solid #202d40;padding:27px 17px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;padding:0 9px 38px}.brand-mark{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,#647cf7,#8d5cf6);display:grid;place-items:center;color:white;box-shadow:0 7px 20px #647cf733}.brand strong{display:block;font-size:15px;letter-spacing:-.3px}.brand span{display:block;font-size:8px;letter-spacing:1.25px;color:#71829b;margin-top:4px}.workspace-label,.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#71839d}.workspace-label{padding:0 11px 12px}.sidebar nav{display:grid;gap:5px}.nav-button{height:43px;border:0;background:transparent;color:#9cabc0;border-radius:9px;display:flex;align-items:center;gap:12px;padding:0 12px;text-align:left;font-size:13px}.nav-button:hover,.nav-button.active{background:#1d2b42;color:#fff}.nav-button.active{box-shadow:inset 3px 0 #8290ff}.nav-button span{flex:1}.nav-button small{font-size:10px;color:#8092ad}.sidebar-bottom{margin-top:auto}.secure-card{display:flex;gap:10px;align-items:center;padding:13px;background:#17263a;border:1px solid #263951;border-radius:10px;color:#91a5c2;margin-bottom:17px}.secure-card b,.secure-card span{display:block}.secure-card b{font-size:11px;color:#dce6f5}.secure-card span{font-size:10px;color:#8192ab;margin-top:4px}.profile{border-top:1px solid #263448;padding:17px 3px 0;display:flex;align-items:center;gap:9px}.avatar{width:34px;height:34px;border-radius:50%;background:#34486a;color:#cbd8ff;display:grid;place-items:center;font-weight:700}.profile-info{min-width:0;flex:1}.profile-info b,.profile-info span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.profile-info b{font-size:11px}.profile-info span{font-size:9px;color:#8192ab;margin-top:4px}.main-area{min-width:0;flex:1}.topbar{height:76px;border-bottom:1px solid #202d40;display:flex;align-items:center;justify-content:space-between;padding:0 42px;background:#0e1726}.crumb{font-size:12px;color:#7d8da6}.crumb span{padding:0 9px;color:#43536b}.crumb b{color:#d9e3f1;font-weight:600}.top-actions{display:flex;align-items:center;gap:17px}.search-wrap{height:38px;width:min(390px,36vw);border:1px solid #2a3a52;background:#121f32;border-radius:8px;display:flex;align-items:center;gap:9px;padding:0 11px;color:#788ba8}.search-wrap input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:#e7edf7;font-size:11px}.search-wrap input::placeholder{color:#73839b}.search-wrap kbd{font-size:9px;color:#71819a;border:1px solid #34445c;border-radius:4px;padding:3px 5px}.help-button,.icon-button{border:0;background:transparent;color:#91a1b9;display:grid;place-items:center;width:32px;height:32px;border-radius:7px}.help-button:hover,.icon-button:hover{background:#22324a;color:white}.content{max-width:1440px;margin:0 auto;padding:43px 48px 70px}.welcome-row,.collection-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}.welcome-row h1,.page-heading h1{font-size:29px;letter-spacing:-1px;margin:10px 0 8px;color:#f2f5fb}.welcome-row p,.page-heading p{font-size:12px;color:#8292a9;margin:0}.wave{color:#a5a4ff}.primary-button{border:0;border-radius:8px;background:linear-gradient(100deg,#647cf7,#8465ed);color:white;height:39px;padding:0 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:11px;font-weight:700;box-shadow:0 7px 20px #657cf72b}.primary-button:hover{filter:brightness(1.1);transform:translateY(-1px)}.primary-button:disabled{opacity:.55;cursor:wait;transform:none}.primary-button.full{width:100%;margin-top:5px;height:43px}.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}.stat-card{position:relative;overflow:hidden;background:#121f32;border:1px solid #25364d;border-radius:11px;padding:17px;display:flex;align-items:center;gap:13px}.stat-icon,.quick-icon{width:39px;height:39px;border-radius:10px;display:grid;place-items:center}.stat-icon svg,.quick-icon svg{width:19px;height:19px}.blue{background:#223c63;color:#8cbaff}.violet{background:#382d62;color:#b5a0ff}.orange{background:#563b2b;color:#ffb47e}.green{background:#204c45;color:#7ce0bd}.stat-card span,.stat-card b{display:block}.stat-card span{font-size:10px;color:#8c9cb3}.stat-card b{font-size:23px;margin-top:4px;letter-spacing:-.7px}.stat-spark{margin-left:auto;color:#546c90;align-self:flex-start}.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin:39px 0 15px}.section-head h2{font-size:17px;margin:6px 0 0;letter-spacing:-.4px}.muted{font-size:10px;color:#71829a}.quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.quick-card{display:flex;align-items:center;gap:12px;text-align:left;padding:16px;background:#121f32;border:1px solid #26374e;border-radius:10px;color:#e8eef8}.quick-card:hover{border-color:#647cf7;background:#17253b}.quick-card>div:nth-child(2){min-width:0;flex:1}.quick-card b,.quick-card span{display:block}.quick-card b{font-size:11px}.quick-card span{font-size:9px;color:#8192aa;margin-top:5px}.quick-arrow{color:#647a9c}.recent-head{margin-top:40px}.text-button{border:0;background:transparent;color:#9caeff;font-size:10px;display:flex;align-items:center;gap:5px}.item-list{border:1px solid #26364b;border-radius:10px;overflow:hidden;background:#111e30}.list-row{min-height:65px;padding:11px 16px;display:flex;align-items:center;gap:13px;border-bottom:1px solid #243248}.list-row:last-child{border-bottom:0}.item-icon{width:34px;height:34px;border-radius:9px;background:#202f48;color:#9eb5e5;display:grid;place-items:center;flex-shrink:0}.item-main{min-width:0;flex:1}.item-main b,.item-main span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.item-main b{font-size:11px;color:#e3eaf5}.item-main span{font-size:10px;color:#7e90aa;margin-top:5px}.type-pill,.visibility{font-size:9px;padding:5px 8px;border-radius:5px;background:#25334a;color:#a9bad4;white-space:nowrap}.page-heading{margin-bottom:25px}.page-heading h1{margin-top:9px}.collection-top{margin-bottom:4px}.collection-top .page-heading{margin-bottom:21px}.visibility{font-size:8px;letter-spacing:.4px}.visibility.private{background:#29354a;color:#b7c3d5}.visibility.team{background:#3a315b;color:#c4b4ff}.visibility.public{background:#204a45;color:#85d8b9}.collection-row .danger{color:#8f6e77}.collection-row .danger:hover{color:#ff8d9a;background:#462b38}.empty-state{min-height:220px;border:1px dashed #34445c;border-radius:11px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:#aebbd0;text-align:center;padding:25px}.empty-state b{font-size:13px}.empty-state span{font-size:10px;color:#8192a9;max-width:340px;line-height:1.6}.empty-icon{width:43px;height:43px;border-radius:13px;background:#202f49;color:#a9aaff;display:grid;place-items:center;margin-bottom:4px}.auth-page{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;background:#0c1422}.auth-art{position:relative;overflow:hidden;background:radial-gradient(ellipse at 65% 40%,#263e68 0%,#172944 35%,#101b2e 72%);padding:55px 9%;display:flex;flex-direction:column;justify-content:center}.art-content{position:relative;z-index:1;max-width:490px}.brand-mark.large{width:51px;height:51px;margin-bottom:36px}.art-content h1{font-size:53px;line-height:1.08;letter-spacing:-2.5px;margin:15px 0 20px;color:#f4f6fc}.art-content h1 span{color:#9ca8ff}.art-content p{max-width:390px;color:#a1b1c9;font-size:13px;line-height:1.8}.art-pills{display:flex;gap:9px;margin-top:32px;flex-wrap:wrap}.art-pills span{display:flex;align-items:center;gap:6px;border:1px solid #53678566;background:#243a59aa;color:#c6d3e7;border-radius:30px;padding:8px 11px;font-size:10px}.art-footer{position:absolute;bottom:27px;left:9%;font-size:8px;letter-spacing:1.4px;color:#657b9b}.art-orbit{position:absolute;border:1px solid #8299c21b;border-radius:50%;width:530px;height:530px;right:-210px;top:13%}.orbit-two{width:700px;height:700px;right:-295px;top:3%}.auth-panel{display:flex;align-items:center;justify-content:center;position:relative;padding:40px}.auth-box{width:min(380px,100%)}.auth-box h2{font-size:28px;letter-spacing:-1px;margin:10px 0 8px}.auth-sub{font-size:11px;color:#899ab2;margin:0 0 29px}.auth-box form,.modal-form{display:grid;gap:16px}.auth-box label,.modal-form label{display:grid;gap:7px;font-size:10px;color:#aebbd0;font-weight:600}.auth-box input,.modal-form input,.modal-form textarea,.modal-form select{width:100%;background:#121f32;border:1px solid #30415a;border-radius:7px;color:#e9eff8;padding:11px 12px;outline:0;font-size:11px}.auth-box input:focus,.modal-form input:focus,.modal-form textarea:focus,.modal-form select:focus{border-color:#8493ff;box-shadow:0 0 0 3px #8290ff1b}.auth-box input::placeholder,.modal-form input::placeholder,.modal-form textarea::placeholder{color:#5e718c}.auth-switch{text-align:center;color:#8b9cb4;font-size:10px;margin-top:22px}.auth-switch button{border:0;background:transparent;color:#a7b2ff;font-weight:700}.auth-note{display:flex;justify-content:center;align-items:center;gap:7px;color:#6f829e;font-size:9px;margin-top:45px}.auth-version{position:absolute;bottom:22px;right:35px;color:#5c6e89;font-size:8px;letter-spacing:1px}.auth-version span{padding:0 5px}.mobile-brand{display:none}.form-error{border:1px solid #75404c;background:#3b202b;color:#ffb2bd;border-radius:7px;padding:10px;font-size:10px}.modal-backdrop{position:fixed;inset:0;z-index:20;background:#050a12c9;display:grid;place-items:center;padding:20px}.modal{width:min(500px,100%);max-height:92vh;overflow:auto;background:#121e30;border:1px solid #33445d;border-radius:13px;padding:22px;box-shadow:0 25px 90px #0009}.modal.wide{width:min(720px,100%)}.modal-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}.modal-head h2{font-size:19px;margin:7px 0 0}.modal-form{gap:13px}.modal-form textarea{resize:vertical}.modal-form select{appearance:auto}.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:13px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:5px}.secondary-button{height:39px;padding:0 15px;border:1px solid #34465f;background:#1a2940;color:#c2cee0;border-radius:8px;font-size:11px}.toast{position:fixed;z-index:30;right:24px;bottom:24px;display:flex;align-items:center;gap:9px;padding:12px 15px;border-radius:9px;font-size:11px;box-shadow:0 10px 35px #0008}.toast.success{background:#174638;color:#b1f0d5;border:1px solid #2a765e}.toast.error{background:#512b35;color:#ffd2d8;border:1px solid #854b59}.toast button{border:0;background:transparent;color:inherit;margin-left:7px}
+@media(max-width:1000px){.sidebar{width:220px}.content{padding:32px 25px}.topbar{padding:0 25px}.stats-grid{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:1fr}.auth-art{padding:45px 7%}.art-content h1{font-size:43px}}
+@media(max-width:700px){.sidebar{width:64px;padding:20px 8px}.brand{padding:0 4px 30px}.brand>div:last-child,.workspace-label,.nav-button span,.nav-button small,.secure-card,.profile-info,.profile .icon-button{display:none}.nav-button{justify-content:center;padding:0}.profile{justify-content:center}.topbar{height:62px;padding:0 13px}.crumb{font-size:10px}.search-wrap{width:43vw}.search-wrap kbd{display:none}.content{padding:27px 15px}.welcome-row{align-items:flex-start;flex-direction:column}.welcome-row h1{font-size:25px}.stats-grid{gap:8px}.stat-card{padding:12px;gap:9px}.stat-icon{width:33px;height:33px}.stat-card b{font-size:19px}.quick-card{padding:13px}.auth-page{grid-template-columns:1fr}.auth-art{display:none}.auth-panel{min-height:100vh;padding:25px}.mobile-brand{display:flex;align-items:center;gap:10px;margin-bottom:45px}.mobile-brand b{font-size:14px}.auth-version{right:0;left:0;text-align:center}.collection-top{align-items:flex-start;flex-direction:column}.collection-top .page-heading{margin-bottom:0}.collection-top>.primary-button{margin-bottom:15px}.two-cols{grid-template-columns:1fr}.list-row{padding:10px}.visibility{display:none}}
+
+
+/* =========================================================
+   Dragon Ball Hero Banner — balanced layout and clear copy
+   Overrides legacy hero rules without changing other pages.
+   ========================================================= */
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+  isolation: isolate;
+  position: relative;
+  display: block;
+  height: clamp(270px, 23vw, 330px);
+  min-height: 270px;
+  margin: 0 0 22px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #b9dcfa;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(255,255,255,.98) 0%, rgba(240,249,255,.94) 38%, rgba(216,239,255,.9) 70%, rgba(191,226,255,.9) 100%);
+  box-shadow: 0 12px 30px rgba(35, 112, 184, .14), inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg,
+      rgba(241,249,255,.99) 0%,
+      rgba(241,249,255,.97) 27%,
+      rgba(235,247,255,.86) 38%,
+      rgba(228,244,255,.34) 53%,
+      rgba(228,244,255,0) 70%);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  height: 34px;
+  pointer-events: none;
+  background: linear-gradient(0deg, rgba(197,229,252,.68), transparent);
+}
+
+.content .dragon-dashboard .dragon-hero-art {
+  position: absolute;
+  z-index: 0;
+  right: 0;
+  bottom: 0;
+  width: min(73%, 1050px);
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  object-position: right bottom;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+
+.content .dragon-dashboard .dragon-hero-wash {
+  display: none;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  position: absolute;
+  z-index: 2;
+  top: 22px;
+  left: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  max-width: 340px;
+  padding: 0;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+  color: #ffcf24;
+  font-size: clamp(29px, 3vw, 43px);
+  line-height: .98;
+  font-weight: 1000;
+  letter-spacing: -2px;
+  -webkit-text-stroke: 1.4px #142b59;
+  paint-order: stroke fill;
+  text-shadow: 2px 3px 0 #d62d20, 4px 5px 0 rgba(15,43,91,.16);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title b {
+  color: #ed332c;
+  font-weight: 1000;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 3px 0 0 5px;
+  color: #102b59;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+  font-size: 23px;
+  line-height: 1.08;
+  font-weight: 850;
+  letter-spacing: -.8px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+  margin-top: 4px;
+  color: #355779;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .15px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  position: absolute;
+  z-index: 3;
+  left: 26px;
+  bottom: 19px;
+  width: min(440px, 43%);
+  min-height: 112px;
+  padding: 16px 19px 15px;
+  border: 1px solid rgba(255,255,255,.96);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255,255,255,.96), rgba(244,250,255,.88));
+  box-shadow: 0 9px 26px rgba(43,103,157,.15), inset 0 1px 0 #fff;
+  backdrop-filter: blur(8px);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #27649b;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.35px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .capsule-mini {
+  width: 23px;
+  height: 23px;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 23px;
+  border: 2px solid #2784d5;
+  border-radius: 50%;
+  color: #1766ad;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+  margin: 0 0 5px;
+  color: #102d5d;
+  font-size: clamp(21px, 2vw, 27px);
+  line-height: 1.16;
+  font-weight: 850;
+  letter-spacing: -.8px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 span {
+  color: #f5ad16;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome p {
+  max-width: 390px;
+  margin: 0;
+  color: #496b8c;
+  font-size: 11px;
+  line-height: 1.5;
+  font-weight: 550;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-add-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  margin-top: 10px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(100deg, #1689ed, #0865d8);
+  box-shadow: 0 5px 13px rgba(10,111,215,.24), inset 0 1px 0 rgba(255,255,255,.25);
+  font-size: 11px;
+  font-weight: 800;
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-add-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 8px 17px rgba(10,111,215,.3);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-floating-ball {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border: 2px solid rgba(255,255,255,.9);
+  border-radius: 50%;
+  color: #a83b13;
+  background: radial-gradient(circle at 32% 25%, #fff4a6 0%, #ffcf42 36%, #f28a13 78%, #d95c08 100%);
+  box-shadow: 0 4px 12px rgba(166,93,12,.24), inset 0 2px 4px rgba(255,255,255,.75);
+  text-shadow: 0 1px 1px rgba(255,255,255,.5);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .ball-one {
+  top: 19px;
+  left: 42%;
+  width: 38px;
+  height: 38px;
+  font-size: 15px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .ball-two {
+  right: 29%;
+  bottom: 22px;
+  width: 32px;
+  height: 32px;
+  font-size: 9px;
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+    height: 285px;
+  }
+  .content .dragon-dashboard .dragon-hero-art {
+    width: 78%;
+    opacity: .95;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    width: min(410px, 52%);
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+    height: 365px;
+    min-height: 365px;
+    border-radius: 19px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase::before {
+    background: linear-gradient(180deg,
+      rgba(241,249,255,.99) 0%,
+      rgba(241,249,255,.97) 38%,
+      rgba(235,247,255,.48) 61%,
+      rgba(228,244,255,.05) 100%);
+  }
+  .content .dragon-dashboard .dragon-hero-art {
+    width: 100%;
+    height: 56%;
+    object-fit: contain;
+    object-position: right bottom;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 17px;
+    left: 17px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+    font-size: 30px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+    font-size: 19px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    min-height: 0;
+    padding: 12px 14px;
+    border-radius: 16px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-kicker {
+    margin-bottom: 5px;
+    font-size: 8px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+    font-size: 20px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome p {
+    font-size: 10px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-add-button {
+    min-height: 33px;
+    margin-top: 8px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .ball-one {
+    top: 20px;
+    right: 17px;
+    left: auto;
+    width: 30px;
+    height: 30px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .ball-two {
+    display: none;
+  }
+}
+
+
+/* =========================================================
+   Hero banner composition fix:
+   - show the complete character lineup
+   - remove the heavy white fade over Goku
+   - keep text on a clean left panel
+   - use the full banner width without snapshotting the UI
+   ========================================================= */
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+  height: clamp(280px, 21vw, 330px);
+  min-height: 280px;
+  overflow: hidden;
+  background: linear-gradient(110deg, #edf8ff 0%, #d9efff 52%, #c7e8ff 100%);
+}
+
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase::before {
+  /* Only soften the narrow text-side edge; do not wash out the characters. */
+  background: linear-gradient(90deg,
+    rgba(239,248,255,.99) 0%,
+    rgba(239,248,255,.96) 16%,
+    rgba(239,248,255,.76) 23%,
+    rgba(239,248,255,.18) 31%,
+    rgba(239,248,255,0) 38%);
+}
+
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase::after {
+  height: 24px;
+  background: linear-gradient(0deg, rgba(197,229,252,.35), transparent);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .dragon-hero-art {
+  display: block;
+  position: absolute;
+  z-index: 0;
+  left: 18%;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 82%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center center;
+  opacity: 1;
+  filter: none;
+  transform: none;
+  image-rendering: auto;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .dragon-hero-wash {
+  display: none !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  top: 22px;
+  left: 27px;
+  max-width: 330px;
+  z-index: 3;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  left: 25px;
+  bottom: 18px;
+  width: min(440px, 36%);
+  min-height: 0;
+  padding: 15px 18px 14px;
+  z-index: 4;
+  background: linear-gradient(135deg, rgba(255,255,255,.97), rgba(245,251,255,.94));
+  border: 1px solid rgba(255,255,255,.98);
+  box-shadow: 0 8px 24px rgba(31,91,145,.16), inset 0 1px 0 #fff;
+  backdrop-filter: blur(5px);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-floating-ball {
+  z-index: 3;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .ball-one {
+  top: 17px;
+  left: 42%;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .ball-two {
+  right: 28%;
+  bottom: 19px;
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+    height: 300px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .dragon-hero-art {
+    left: 15%;
+    width: 85%;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    width: min(410px, 48%);
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+    height: 390px;
+    min-height: 390px;
+  }
+  .content .dragon-dashboard .dragon-hero.dragon-hero--showcase::before {
+    background: linear-gradient(180deg,
+      rgba(239,248,255,.99) 0%,
+      rgba(239,248,255,.96) 34%,
+      rgba(239,248,255,.25) 52%,
+      rgba(239,248,255,0) 68%);
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .dragon-hero-art {
+    left: 0;
+    right: 0;
+    top: 112px;
+    bottom: 0;
+    width: 100%;
+    height: calc(100% - 112px);
+    object-fit: contain;
+    object-position: center bottom;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 14px;
+    left: 16px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    padding: 11px 13px;
+  }
+}
+
+
+/* Compact welcome panel: match the reference proportions */
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  width: min(420px, 31%);
+  min-height: 0;
+  padding: 12px 16px 11px;
+  border-radius: 18px;
+  left: 25px;
+  bottom: 17px;
+  gap: 0;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-kicker {
+  gap: 7px;
+  margin-bottom: 6px;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .capsule-mini {
+  width: 21px;
+  height: 21px;
+  flex-basis: 21px;
+  font-size: 11px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+  margin-bottom: 4px;
+  font-size: clamp(19px, 1.65vw, 23px);
+  line-height: 1.12;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome p {
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-add-button {
+  min-height: 32px;
+  margin-top: 8px;
+  padding: 0 13px;
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    width: min(390px, 43%);
+    padding: 11px 14px 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    padding: 10px 12px;
+    border-radius: 15px;
+  }
+
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+    font-size: 19px;
+  }
+
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome p {
+    font-size: 10px;
+  }
+}
+
+
+/* Final welcome panel adjustment: smaller footprint, stronger contrast */
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  width: min(350px, 27%);
+  padding: 10px 13px 9px;
+  left: 25px;
+  bottom: 15px;
+  border-radius: 15px;
+  background: rgba(250, 253, 255, .985);
+  border: 1px solid rgba(190, 220, 244, .98);
+  box-shadow: 0 7px 18px rgba(20, 75, 125, .2), inset 0 1px 0 #fff;
+  backdrop-filter: none;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-kicker {
+  margin-bottom: 4px;
+  color: #164f83;
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .capsule-mini {
+  width: 19px;
+  height: 19px;
+  flex-basis: 19px;
+  border-color: #1477c4;
+  color: #07599c;
+  font-size: 10px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+  margin: 0 0 3px;
+  color: #092b58;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.12;
+  letter-spacing: -.55px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 span {
+  color: #e99b00;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome p {
+  color: #294f72;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-add-button {
+  min-height: 28px;
+  margin-top: 6px;
+  padding: 0 11px;
+  font-size: 9px;
+  box-shadow: 0 4px 10px rgba(10, 91, 170, .28), inset 0 1px 0 rgba(255,255,255,.28);
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    width: min(330px, 43%);
+    padding: 9px 11px 8px;
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    padding: 9px 11px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome h1 {
+    font-size: 17px;
+  }
+}
+
+
+/* Brand lockup: compact, centered and visually balanced like the reference */
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  top: 20px;
+  left: 25px;
+  width: min(330px, 27%);
+  max-width: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  text-align: center;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+  justify-content: center;
+  align-items: baseline;
+  width: 100%;
+  font-size: clamp(27px, 2.45vw, 37px);
+  line-height: 1;
+  letter-spacing: -1.35px;
+  -webkit-text-stroke: 1.25px #10295a;
+  text-shadow: 1.5px 2px 0 #d62d20, 0 3px 7px rgba(14, 55, 105, .12);
+  white-space: nowrap;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+  align-items: center;
+  margin: 3px 0 0;
+  text-align: center;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+  font-size: clamp(18px, 1.65vw, 23px);
+  line-height: 1.05;
+  letter-spacing: -.55px;
+  color: #102d5d;
+  text-shadow: 0 1px 0 rgba(255,255,255,.65);
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+  margin-top: 4px;
+  color: #31577d;
+  font-size: clamp(9px, .78vw, 11px);
+  font-weight: 750;
+  letter-spacing: .35px;
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    width: min(300px, 34%);
+    left: 20px;
+    top: 17px;
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 14px;
+    left: 50%;
+    width: min(290px, calc(100% - 32px));
+    max-width: none;
+    transform: translateX(-50%);
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+    font-size: clamp(25px, 8vw, 32px);
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+    font-size: 19px;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+    font-size: 9px;
+  }
+}
+
+
+/* Final correction: match the compact left-aligned brand lockup in the reference */
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  top: 20px !important;
+  left: 25px !important;
+  right: auto !important;
+  width: min(330px, 68%) !important;
+  max-width: 330px !important;
+  transform: none !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  gap: 0 !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+  width: auto !important;
+  justify-content: flex-start !important;
+  align-items: baseline !important;
+  white-space: nowrap !important;
+  font-size: clamp(30px, 3.2vw, 43px) !important;
+  line-height: .98 !important;
+  letter-spacing: -1.7px !important;
+  text-align: left !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+  width: auto !important;
+  align-items: flex-start !important;
+  margin: 3px 0 0 5px !important;
+  text-align: left !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+  font-size: clamp(19px, 1.75vw, 24px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.6px !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+  margin-top: 4px !important;
+  font-size: clamp(9px, .82vw, 11px) !important;
+  font-weight: 750 !important;
+  letter-spacing: .25px !important;
+  line-height: 1.2 !important;
+}
+
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 17px !important;
+    left: 20px !important;
+    width: min(310px, 70%) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 14px !important;
+    left: 15px !important;
+    right: auto !important;
+    width: min(285px, 74%) !important;
+    transform: none !important;
+    align-items: flex-start !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-title {
+    font-size: clamp(26px, 7.2vw, 34px) !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+    align-items: flex-start !important;
+    margin-left: 4px !important;
+    text-align: left !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+    font-size: 19px !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+    font-size: 9px !important;
+  }
+}
+
+
+/* Standalone Dragon Ball logo asset: crisp transparent PNG, not simulated text. */
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  width: min(330px, 68%) !important;
+  max-width: 330px !important;
+  gap: 0 !important;
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+  display: block !important;
+  width: min(292px, 100%) !important;
+  height: auto !important;
+  max-height: 82px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  margin: 0 0 1px -3px !important;
+  filter: drop-shadow(0 2px 1px rgba(16, 43, 89, .12));
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+  margin: 0 0 0 5px !important;
+}
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+    width: min(270px, 100%) !important;
+    max-height: 72px !important;
+  }
+}
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    width: min(260px, 78%) !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+    width: min(235px, 100%) !important;
+    max-height: 64px !important;
+  }
+}
+
+
+/* Balanced hero branding: center the Dragon Ball logo over the welcome card.
+   Both blocks share the same left edge and width so they read as one column. */
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  top: 16px !important;
+  left: 25px !important;
+  right: auto !important;
+  width: min(350px, 27%) !important;
+  max-width: 350px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  text-align: center !important;
+  transform: none !important;
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+  display: block !important;
+  width: min(305px, 94%) !important;
+  max-width: 100% !important;
+  max-height: 76px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: 0 auto 1px !important;
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+  width: 100% !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+  font-size: clamp(19px, 1.7vw, 23px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.45px !important;
+}
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+  margin-top: 4px !important;
+  font-size: clamp(9px, .78vw, 10px) !important;
+  letter-spacing: .3px !important;
+  line-height: 1.2 !important;
+}
+/* Keep the welcome card directly aligned under the centered brand column. */
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  left: 25px !important;
+  width: min(350px, 27%) !important;
+}
+@media (max-width: 900px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 14px !important;
+    left: 20px !important;
+    width: min(330px, 43%) !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+    width: min(280px, 94%) !important;
+    max-height: 68px !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 20px !important;
+    width: min(330px, 43%) !important;
+  }
+}
+@media (max-width: 700px) {
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+    top: 12px !important;
+    left: 50% !important;
+    right: auto !important;
+    width: min(290px, calc(100% - 24px)) !important;
+    transform: translateX(-50%) !important;
+    align-items: center !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-dragon-logo {
+    width: min(245px, 94%) !important;
+    max-height: 62px !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy {
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy strong {
+    font-size: 19px !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-brand-copy small {
+    font-size: 9px !important;
+  }
+  .content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+  }
+}
+
+
+/* Full Dashboard world background: West City panorama behind the UI.
+   Keep the left navigation independent and retain readable glass-like panels. */
+.app-shell {
+  background: #dff1ff !important;
+}
+
+.main-area {
+  position: relative;
+  isolation: isolate;
+  background-color: #d9efff !important;
+  /* Richer West City artwork: sky, towers, flying pods and green foreground
+     remain visible behind the transparent hero and glass dashboard panels. */
+  background-image:
+    linear-gradient(180deg, rgba(224, 244, 255, .08) 0%, rgba(224, 244, 255, .12) 58%, rgba(224, 244, 255, .22) 100%),
+    url("/images/dragonball/bg-west-city.webp") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: center top, center 12% !important;
+  background-size: cover, cover !important;
+  background-attachment: fixed, fixed !important;
+}
+
+.topbar {
+  background: rgba(235, 247, 255, .82) !important;
+  border-bottom: 1px solid rgba(135, 190, 232, .48) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.crumb { color: #52708e !important; }
+.crumb span { color: #8ba9c4 !important; }
+.crumb b { color: #173d68 !important; }
+
+.content {
+  position: relative;
+  z-index: 0;
+}
+
+/* Let the panorama contribute to the hero while keeping the character art clear. */
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+  background:
+    linear-gradient(105deg,
+      rgba(235, 248, 255, .90) 0%,
+      rgba(231, 246, 255, .76) 31%,
+      rgba(224, 242, 255, .24) 58%,
+      rgba(224, 242, 255, .08) 100%) !important;
+  border-color: rgba(153, 205, 242, .82) !important;
+  box-shadow: 0 12px 30px rgba(35, 112, 184, .12),
+              inset 0 1px 0 rgba(255,255,255,.88) !important;
+}
+
+/* Soft glass surfaces allow the city to remain visible around and subtly through cards. */
+.content .dragon-dashboard .dragon-panel,
+.content .dragon-dashboard .stat-card,
+.content .dragon-dashboard .dashboard-search {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (max-width: 900px) {
+  .main-area {
+    background-attachment: scroll, scroll !important;
+    background-position: center top, 58% top !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .main-area {
+    background-image:
+      linear-gradient(180deg, rgba(224, 244, 255, .12), rgba(224, 244, 255, .24)),
+      url("/images/dragonball/bg-west-city.webp") !important;
+    background-size: cover, cover !important;
+    background-position: center top, 54% 12% !important;
+  }
+  .topbar {
+    background: rgba(235, 247, 255, .90) !important;
+  }
+}
+
+
+/* Preview variant: hide the Goku/character hero artwork and reveal the page wallpaper. */
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+  background: rgba(218, 240, 255, .22) !important;
+  border-color: rgba(157, 205, 240, .78) !important;
+  box-shadow: 0 10px 28px rgba(35, 112, 184, .10),
+              inset 0 1px 0 rgba(255,255,255,.58) !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase::before {
+  background: linear-gradient(90deg,
+    rgba(235,248,255,.34) 0%,
+    rgba(235,248,255,.20) 48%,
+    rgba(235,248,255,.04) 100%) !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase::after {
+  height: 22px;
+  background: linear-gradient(0deg, rgba(191,226,250,.22), transparent) !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-brand-lockup {
+  top: 22px;
+  left: 28px;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  background: rgba(255,255,255,.88) !important;
+  border-color: rgba(255,255,255,.96) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+
+/* Seamless hero: remove the rounded bordered panel that previously framed the banner. */
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase::before,
+.content .dragon-dashboard .dragon-hero.dragon-hero--showcase::after {
+  display: none !important;
+}
+
+.content .dragon-dashboard .dragon-hero--showcase .hero-welcome {
+  border-radius: 18px !important;
+  box-shadow: 0 8px 24px rgba(27, 91, 150, .12) !important;
+}
+
+
+/* =========================================================
+   Dragon Ball search polish
+   Compact global search + prominent dashboard search share
+   one Capsule Corp visual language.
+   ========================================================= */
+
+.topbar {
+  min-height: 68px !important;
+  padding-inline: clamp(18px, 3vw, 42px) !important;
+}
+
+.top-actions {
+  gap: 12px !important;
+}
+
+/* Small global search in the top navigation */
+.topbar .search-wrap {
+  width: min(340px, 34vw) !important;
+  height: 42px !important;
+  padding: 0 13px !important;
+  gap: 10px !important;
+  border: 1px solid rgba(91, 157, 215, .34) !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg,
+    rgba(255,255,255,.94),
+    rgba(232,246,255,.91)) !important;
+  color: #28639a !important;
+  box-shadow:
+    0 4px 14px rgba(39, 111, 174, .09),
+    inset 0 1px 0 rgba(255,255,255,.98) !important;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease !important;
+}
+
+.topbar .search-wrap:focus-within {
+  border-color: rgba(28, 133, 229, .72) !important;
+  box-shadow:
+    0 0 0 3px rgba(39, 143, 232, .12),
+    0 7px 18px rgba(39, 111, 174, .13),
+    inset 0 1px 0 rgba(255,255,255,.98) !important;
+  transform: translateY(-1px);
+}
+
+.topbar .search-wrap > svg {
+  width: 17px !important;
+  height: 17px !important;
+  flex: 0 0 auto;
+  color: #2679bd !important;
+  stroke-width: 2.25;
+}
+
+.topbar .search-wrap input {
+  min-width: 0;
+  color: #153d66 !important;
+  font-size: 11px !important;
+  font-weight: 550;
+  letter-spacing: .05px;
+}
+
+.topbar .search-wrap input::placeholder {
+  color: #7894ad !important;
+  opacity: 1;
+}
+
+.topbar .search-wrap kbd {
+  flex: 0 0 auto;
+  border: 1px solid rgba(87, 143, 190, .26) !important;
+  border-radius: 6px !important;
+  padding: 3px 6px !important;
+  background: rgba(221, 239, 253, .82) !important;
+  color: #527b9e !important;
+  font-size: 9px !important;
+  line-height: 1.2;
+}
+
+/* Main dashboard search: the primary search surface */
+.content .dragon-dashboard .dashboard-search {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  gap: 13px !important;
+  width: 100%;
+  min-height: 58px !important;
+  margin: 14px 0 20px !important;
+  padding: 6px 7px 6px 20px !important;
+  border: 1px solid rgba(103, 171, 222, .46) !important;
+  border-radius: 999px !important;
+  background: linear-gradient(105deg,
+    rgba(255,255,255,.97) 0%,
+    rgba(244,250,255,.95) 58%,
+    rgba(231,245,255,.94) 100%) !important;
+  color: #2679bd !important;
+  box-shadow:
+    0 8px 22px rgba(35, 111, 177, .12),
+    inset 0 1px 0 rgba(255,255,255,.98) !important;
+  overflow: hidden;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease !important;
+}
+
+.content .dragon-dashboard .dashboard-search:focus-within {
+  border-color: rgba(23, 130, 224, .72) !important;
+  box-shadow:
+    0 0 0 4px rgba(35, 139, 226, .10),
+    0 10px 25px rgba(35, 111, 177, .16),
+    inset 0 1px 0 rgba(255,255,255,.98) !important;
+  transform: translateY(-1px);
+}
+
+.content .dragon-dashboard .dashboard-search > svg {
+  flex: 0 0 auto;
+  width: 22px !important;
+  height: 22px !important;
+  color: #286fa9 !important;
+  stroke-width: 2.15;
+}
+
+.content .dragon-dashboard .dashboard-search input {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  height: 44px !important;
+  padding: 0 5px !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #173f68 !important;
+  font-size: 13px !important;
+  font-weight: 550 !important;
+  letter-spacing: .05px;
+}
+
+.content .dragon-dashboard .dashboard-search input::placeholder {
+  color: #7894ad !important;
+  opacity: 1;
+}
+
+.content .dragon-dashboard .dashboard-search input:focus {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+.content .dragon-dashboard .dashboard-search button {
+  flex: 0 0 auto;
+  min-width: 145px !important;
+  height: 46px !important;
+  padding: 0 17px 0 20px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 13px !important;
+  border: 1px solid rgba(255,255,255,.38) !important;
+  border-radius: 999px !important;
+  background: linear-gradient(110deg, #1687ed 0%, #0872dc 58%, #075fc4 100%) !important;
+  color: #fff !important;
+  box-shadow:
+    0 5px 13px rgba(0, 102, 205, .25),
+    inset 0 1px 0 rgba(255,255,255,.24) !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  letter-spacing: .1px;
+  transition: filter .18s ease, transform .18s ease, box-shadow .18s ease !important;
+}
+
+.content .dragon-dashboard .dashboard-search button:hover {
+  filter: brightness(1.06) saturate(1.08);
+  transform: translateY(-1px);
+  box-shadow:
+    0 8px 17px rgba(0, 102, 205, .30),
+    inset 0 1px 0 rgba(255,255,255,.28) !important;
+}
+
+.content .dragon-dashboard .dashboard-search button:active {
+  transform: translateY(0);
+}
+
+.content .dragon-dashboard .dashboard-search button span {
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  margin: 0 !important;
+}
+
+.content .dragon-dashboard .dashboard-search button b {
+  width: 29px !important;
+  height: 29px !important;
+  display: grid !important;
+  place-items: center !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(255,255,255,.72) !important;
+  background: radial-gradient(circle at 34% 28%, #fff2bf 0 10%, #ffc83e 35%, #f18a0a 78%, #d96600 100%) !important;
+  color: #b83c08 !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  box-shadow: 0 2px 5px rgba(100, 66, 0, .22), inset 0 1px 2px rgba(255,255,255,.75) !important;
+}
+
+/* The top search is deliberately quieter; the dashboard search is the hero. */
+@media (max-width: 900px) {
+  .topbar .search-wrap {
+    width: min(300px, 38vw) !important;
+  }
+  .content .dragon-dashboard .dashboard-search {
+    min-height: 54px !important;
+  }
+  .content .dragon-dashboard .dashboard-search button {
+    min-width: 124px !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    gap: 8px;
+    padding-inline: 10px !important;
+  }
+  .top-actions {
+    gap: 7px !important;
+    min-width: 0;
+  }
+  .topbar .search-wrap {
+    width: min(48vw, 230px) !important;
+    height: 36px !important;
+    padding-inline: 10px !important;
+    gap: 7px !important;
+  }
+  .topbar .search-wrap input {
+    font-size: 10px !important;
+  }
+  .content .dragon-dashboard .dashboard-search {
+    min-height: 49px !important;
+    gap: 8px !important;
+    padding: 5px 5px 5px 13px !important;
+    margin: 12px 0 16px !important;
+  }
+  .content .dragon-dashboard .dashboard-search > svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+  .content .dragon-dashboard .dashboard-search input {
+    height: 38px !important;
+    font-size: 11px !important;
+  }
+  .content .dragon-dashboard .dashboard-search button {
+    min-width: 43px !important;
+    width: 43px !important;
+    height: 39px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+  .content .dragon-dashboard .dashboard-search button span {
+    display: none !important;
+  }
+  .content .dragon-dashboard .dashboard-search button b {
+    width: 26px !important;
+    height: 26px !important;
+  }
+}
+
+/* ==========================================
+   Dynamic Collections - Capsule Corp.
+   ========================================== */
+
+.dynamic-collection-tiles {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dynamic-collection-tile {
+  position: relative;
+  overflow: hidden;
+  padding: 0 !important;
+  min-width: 0;
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--collection-color) 72%, #17243d),
+    color-mix(in srgb, var(--collection-color) 35%, #101b30)
+  ) !important;
+}
+
+.collection-tile-open {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 112px;
+  padding: 15px 46px 15px 15px;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.collection-tile-open:hover .dynamic-collection-art {
+  transform: scale(1.05);
+}
+
+.dynamic-collection-art {
+  display: flex;
+  flex: 0 0 76px;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: rgba(255,255,255,.14);
+  transition: transform .2s ease;
+}
+
+.dynamic-collection-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.collection-default-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,.9);
+}
+
+.dynamic-collection-tile .collection-tile-label {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 7px;
+}
+
+.dynamic-collection-tile .collection-tile-label b {
+  overflow: hidden;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dynamic-collection-tile .collection-tile-label small {
+  color: rgba(255,255,255,.72);
+  font-size: 12px;
+}
+
+.collection-edit-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 9px;
+  background: rgba(7,18,38,.35);
+  cursor: pointer;
+}
+
+.collection-edit-button:hover {
+  background: rgba(7,18,38,.7);
+}
+
+.tag-editor-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(5,12,28,.72);
+  backdrop-filter: blur(9px);
+}
+
+.tag-editor-dialog {
+  width: min(100%, 440px);
+  max-height: min(90vh, 720px);
+  overflow-y: auto;
+  padding: 23px;
+  color: var(--text-primary, #17243d);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 20px;
+  background: var(--panel-bg, #fff);
+  box-shadow: 0 24px 80px rgba(0,0,0,.3);
+}
+
+.tag-editor-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.tag-editor-eyebrow {
+  color: #3983c9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.tag-editor-heading h3 {
+  margin: 6px 0 0;
+  font-size: 20px;
+}
+
+.tag-editor-close {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: 10px;
+  background: rgba(120,130,150,.12);
+  cursor: pointer;
+}
+
+.tag-editor-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 160px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  color: white;
+  border-radius: 15px;
+}
+
+.tag-editor-preview img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,.65);
+  border-radius: 15px;
+}
+
+.tag-editor-preview span {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.tag-editor-preview small {
+  color: rgba(255,255,255,.8);
+}
+
+.tag-editor-label {
+  display: block;
+  margin: 15px 0 8px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.tag-editor-upload {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 11px 13px;
+  color: #2876bd;
+  border: 1px dashed #79a9d5;
+  border-radius: 11px;
+  background: rgba(67,145,213,.07);
+  cursor: pointer;
+}
+
+.tag-editor-upload input {
+  display: none;
+}
+
+.tag-editor-upload span {
+  overflow: hidden;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tag-editor-hint {
+  display: block;
+  margin-top: 6px;
+  color: #8490a2;
+  font-size: 11px;
+}
+
+.tag-editor-color {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 45px;
+  padding: 7px 11px;
+  border: 1px solid rgba(120,130,150,.25);
+  border-radius: 10px;
+}
+
+.tag-editor-color input {
+  width: 38px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.tag-editor-color span {
+  font-family: monospace;
+  font-size: 13px;
+}
+
+.tag-editor-error {
+  margin-top: 12px;
+  padding: 10px;
+  color: #bd3030;
+  border-radius: 9px;
+  background: rgba(220,50,50,.09);
+  font-size: 12px;
+}
+
+.tag-editor-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 23px;
+}
+
+.tag-editor-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tag-editor-actions button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.tag-editor-delete {
+  margin-right: auto;
+  color: #d33b3b;
+  background: rgba(220,50,50,.09);
+}
+
+.tag-editor-cancel {
+  color: inherit;
+  background: rgba(120,130,150,.13);
+}
+
+.tag-editor-save {
+  color: white;
+  background: #267bc1;
+}
+
+@media (max-width: 600px) {
+  .dynamic-collection-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .tag-editor-dialog {
+    padding: 18px;
+  }
+
+  .tag-editor-actions {
+    flex-wrap: wrap;
+  }
+}

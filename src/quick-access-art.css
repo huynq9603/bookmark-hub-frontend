@@ -1,0 +1,44 @@
+/* Quick Access: transparent foreground artwork, no image tile/background. */
+.dragon-quick-card {
+  isolation: isolate;
+}
+
+.dragon-quick-card .quick-tile-art {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 78px;
+  height: 78px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  opacity: 1;
+  mix-blend-mode: normal;
+  filter: drop-shadow(0 2px 2px rgba(25, 65, 112, 0.12));
+  pointer-events: none;
+}
+
+.dragon-quick-card .quick-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .dragon-quick-card .quick-tile-art {
+    width: 66px;
+    height: 66px;
+  }
+}
